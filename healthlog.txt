@@ -1,0 +1,46 @@
+ Date and Time:
+Wed Oct 29 11:07:22 UTC 2025
+
+ Uptime:
+ 11:07:22 up  3:17,  1 user,  load average: 0.07, 0.04, 0.01
+
+ CPU Load (from uptime):
+ 0.07, 0.04, 0.01
+
+ Memory Usage (in MB):
+               total        used        free      shared  buff/cache   available
+Mem:            3818         430        3400           3         110        3387
+Swap:           1024           0        1024
+
+ Disk Usage:
+Filesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  1.3G  955G   1% /
+rootfs          1.9G  2.7M  1.9G   1% /init
+none            1.9G     0  1.9G   0% /dev/shm
+none            1.9G  504K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G   72K  1.9G   1% /run/user
+drivers         238G  101G  137G  43% /usr/lib/wsl/drivers
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+none            1.9G   76K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   76K  1.9G   1% /mnt/wslg/doc
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.6.87.2-microsoft-standard-WSL2
+C:\             238G  101G  137G  43% /mnt/c
+tmpfs           382M   20K  382M   1% /run/user/1000
+
+ Top 5 Memory Consuming Processes:
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         195  0.6  0.5 107028 22272 ?        Ssl  11:06   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root          42  0.6  0.4  58640 18500 ?        S<s  11:06   0:00 /usr/lib/systemd/systemd-journald
+systemd+     106  0.3  0.3  21456 12672 ?        Ss   11:06   0:00 /usr/lib/systemd/systemd-resolved
+root           1  2.1  0.3  21620 12284 ?        Ss   11:06   0:01 /sbin/init
+root         172  0.4  0.3 1755840 11776 ?       Ssl  11:06   0:00 /usr/libexec/wsl-pro-service -vv
+
+ Service Status:
+ssh: Not Running
+nginx: Not Running
+
+
+Healthcheck Completed 
+completed at time: 2025-10-29 11:07:23 
