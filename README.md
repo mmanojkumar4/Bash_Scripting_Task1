@@ -1,6 +1,6 @@
 # Bash_Scripting_Task1
 
-Description
+
 A simple Bash script to log system health details — uptime, CPU load, memory, disk usage, and running services — into healthlog.txt.
 
 Features
